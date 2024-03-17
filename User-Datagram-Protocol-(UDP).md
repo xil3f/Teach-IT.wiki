@@ -6,6 +6,7 @@ UDP steht für "User Datagram Protocol" und ist ein Protokoll, das den verbindun
 - Es ermöglicht eine schnelle Übertragung von Informationen, da keine Verbindung zum Empfänger aufgebaut oder eine Antwort abgewartet werden muss.
 - Es erfolgt kein Verbindungsabbau, und die Reihenfolge der übertragenen Pakete wird nicht kontrolliert.
 - Es gibt keine Garantie dafür, dass Pakete vollständig und in der gleichen Reihenfolge, wie sie gesendet wurden, ankommen.
+![udp](https://github.com/xil3f/Teach-IT/assets/1204603/14b31285-116d-40c2-b424-0d7c85184438)
 
 **Anwendungen und Einsatzgebiete von UDP:**
 - UDP wird für Anwendungen genutzt, bei denen Paketverluste nicht so schwerwiegend sind oder die sich selbst um das Verbindungsmanagement kümmern.
