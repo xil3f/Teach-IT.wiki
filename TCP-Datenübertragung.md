@@ -7,3 +7,5 @@ Der Datentransfer im **Transmission Control Protocol (TCP)** basiert darauf, das
 * Dieser bestätigt es wieder mit einem ACK=2921 und so weiter. 
 
 Der Empfänger braucht nicht jedes TCP-Segment zu bestätigen, wenn diese zusammenhängend sind. Empfängt er die TCP-Segmente 1–5, so braucht er nur das letzte TCP-Segment zu bestätigen. Fehlt zum Beispiel das TCP-Segment 3, weil es verlorengegangen ist, so kann er nur die 1 und die 2 bestätigen, 4 und 5 jedoch noch nicht. Da der Sender keine Bestätigung für die 3 bekommt, läuft sein Timer ab, und er verschickt die 3 noch einmal. Kommt die 3 beim Empfänger an, so bestätigt er alle fünf TCP-Segmente, sofern beide Seiten die TCP-Option SACK (Selective ACK) unterstützen. Der Sender startet für jedes TCP-Segment, welches er auf die Reise schickt, einen Retransmission Timer.
+![Tcp_transfer](https://github.com/xil3f/Teach-IT/assets/1204603/21090fec-bf8e-42e1-90b9-4ffd5b675be4)
+
