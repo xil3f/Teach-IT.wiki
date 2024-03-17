@@ -1,5 +1,3 @@
-## Transmission Control Protocol (TCP)
-
 Das **Transmission Control Protocol (TCP)** ist ein zuverlässiges und verbindungsorientiertes Transportprotokoll, das häufig im Internet und in lokalen Netzwerken verwendet wird. Es gewährleistet eine sichere und fehlerfreie Übertragung von Daten zwischen einem Sender und einem Empfänger.
 
 ### Funktionsweise von TCP
