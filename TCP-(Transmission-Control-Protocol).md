@@ -1,4 +1,5 @@
 Das **Transmission Control Protocol (TCP)** ist ein zuverlässiges und verbindungsorientiertes Transportprotokoll, das häufig im Internet und in lokalen Netzwerken verwendet wird. Es gewährleistet eine sichere und fehlerfreie Übertragung von Daten zwischen einem Sender und einem Empfänger.
+
 Der TCP-Header besteht aus mindestens 20 Bytes und maximal 60 Bytes. Darin sind viele Informationen enthalten, die für einen zuverlässigen und verbindungsorientierten Transport notwendig sind.
 
 ### Funktionsweise von TCP
