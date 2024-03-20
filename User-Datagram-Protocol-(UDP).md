@@ -1,6 +1,4 @@
-## User Datagram Protocol (UDP)
-
-Das **User Datagram Protocol (UDP)** ist ein Protokoll, das den verbindungslosen Versand von Datagrammen in IP-basierten Netzwerken ermöglicht. Im Gegensatz zu TCP bietet UDP eine einfachere und schnellere Alternative für die Datenübertragung, verzichtet jedoch auf einige der Sicherheits- und Übertragungsgarantien von TCP.
+Das **User Datagram Protocol (UDP)** ist ein Protokoll, das den verbindungslosen Versand von Datagrammen in IP-basierten Netzwerken ermöglicht. Im Gegensatz zu TCP bietet UDP eine einfachere und schnellere Alternative für die Datenübertragung, verzichtet jedoch auf einige der Übertragungsgarantien von TCP.
 
 Der UDP-Header besteht aus nur 8 Bytes und enthält nur zwingend notwendige Informationen für den Transport. 
 
